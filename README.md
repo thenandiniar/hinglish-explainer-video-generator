@@ -1,102 +1,144 @@
 
-# Hinglish Explainer Video Generator
+<div align="center">
 
-An AI-powered video creation studio designed to turn educational topics into engaging Hinglish explainer videos.
+# 🎬 Hinglish Explainer Video Generator
 
-The goal is to simplify video production by automating script generation, voiceovers, visual planning, subtitles, and final video rendering through a local-first AI pipeline.
+### Turn any topic into an engaging Hinglish explainer video with AI.
 
-## Overview
+<p>
+  <img src="https://img.shields.io/badge/AI-Powered-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Language-Hinglish-EC4899?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+</p>
 
-Creating educational videos involves multiple steps: researching a topic, writing a script, recording narration, finding visuals, adding subtitles, and editing everything together.
+<p>
+  <img src="https://img.shields.io/badge/Status-Under%20Development-F59E0B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM-Local%20AI-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge" />
+</p>
 
-This project aims to bring these steps into one workspace.
+**An AI-powered educational video production studio built to simplify content creation.**
 
-Users can enter a topic, select a video duration, and generate a structured explainer script with scene-wise narration, visual prompts, and captions.
+</div>
 
-## Features
+---
 
-### Implemented
-- React + TypeScript frontend
-- Dark, YouTube-inspired user interface
-- FastAPI backend
-- Topic-based script generation API
-- Configurable video duration
-- Structured scene output
-- Frontend-backend integration
-- API validation using Pydantic
-- Backend tests using Pytest
+## 🌟 What is this?
 
-### In Development
-- Local LLM integration using Ollama
-- Natural Hinglish script generation
-- AI-powered voiceover generation
-- Visual asset generation and selection
-- Automatic subtitle generation and synchronization
-- FFmpeg-based video rendering
-- Project history and export management
+Creating educational videos involves researching, scripting, recording voiceovers, finding visuals, adding subtitles, and editing everything together.
 
-## Tech Stack
+What if one application could automate most of that workflow?
 
-| Component | Technology |
+**Hinglish Explainer Video Generator** aims to transform a simple topic into a complete educational explainer video using AI.
+
+Enter a topic, choose a duration, and generate structured scene-by-scene content in natural Hinglish.
+
+The long-term vision is to build an affordable, local-first AI video production platform.
+
+---
+
+## 🖥️ Application Preview
+
+<div align="center">
+
+### 🏠 Home — Your Video Creation Workspace
+
+<img src="docs/screenshots/home.png" width="100%" alt="Hinglish Explainer Video Generator Home"/>
+
+<br/><br/>
+
+### ✍️ Script Studio — Your AI Script Workspace
+
+<img src="docs/screenshots/script-studio.png" width="100%" alt="Hinglish Explainer Video Generator Script Studio"/>
+
+</div>
+
+---
+
+## ✨ Features
+
+### ✅ Implemented
+
+- 🎨 Modern dark-themed user interface
+- ⚛️ React + TypeScript frontend
+- ⚡ FastAPI backend
+- 🔗 Frontend-backend API integration
+- 📝 Topic-based script generation endpoint
+- ⏱️ Configurable video duration
+- 🎞️ Structured scene output
+- 🛡️ Pydantic request validation
+- 🧪 Backend testing with Pytest
+
+### 🚀 In Development
+
+- 🧠 Local LLM integration using Ollama
+- 🇮🇳 Natural Hinglish narration generation
+- 🎙️ AI voiceover generation
+- 🖼️ Automated visual selection and generation
+- 💬 Automatic subtitle generation
+- ⏳ Audio-caption synchronization
+- 🎥 FFmpeg-powered video rendering
+- 📁 Project history and video exports
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
 |---|---|
 | Frontend | React, TypeScript |
 | Build Tool | Vite |
 | Styling | CSS |
 | Icons | Lucide React |
 | Backend | Python, FastAPI |
-| Data Validation | Pydantic |
+| Validation | Pydantic |
 | Testing | Pytest, HTTPX |
-| Local LLM | Ollama (Qwen 2.5 1.5B planned) |
+| Local AI | Ollama + Qwen 2.5 1.5B (planned) |
 | Video Processing | FFmpeg (planned) |
 
-## Architecture
+---
+
+## 🏗️ System Architecture
 
 ```text
-                 USER
-                   |
-                   v
-          REACT FRONTEND
-           (TypeScript)
-                   |
-                   v
-           FASTAPI BACKEND
-                   |
-          +--------+--------+
-          |                 |
-          v                 v
-      SCRIPT API       VALIDATION
-          |
-          v
-     LOCAL OLLAMA
-       (Planned)
-          |
-          v
-    HINGLISH SCRIPT
-          |
-          v
-    SCENE BREAKDOWN
-          |
-          v
-     VOICEOVER
-       (Planned)
-          |
-          v
-       VISUALS
-       (Planned)
-          |
-          v
-      CAPTIONS
-       (Planned)
-          |
-          v
-    FFMPEG RENDER
-       (Planned)
-          |
-          v
-      FINAL VIDEO
+                  👤 USER
+                    |
+                    v
+             ⚛️ REACT FRONTEND
+                    |
+                    v
+              ⚡ FASTAPI BACKEND
+                    |
+                    v
+             🧠 LOCAL AI ENGINE
+                (OLLAMA)
+                    |
+                    v
+           📝 HINGLISH SCRIPT
+                    |
+                    v
+             🎞️ SCENE BREAKDOWN
+                    |
+          +---------+---------+
+          |         |         |
+          v         v         v
+       🎙️ AUDIO  🖼️ VISUALS  💬 CAPTIONS
+          |         |         |
+          +---------+---------+
+                    |
+                    v
+              🎬 FFMPEG
+                    |
+                    v
+             📱 FINAL VIDEO
 ```
 
-## Project Structure
+*AI engine, audio, visuals, captions, and rendering are planned pipeline components.*
+
+---
+
+## 📂 Project Structure
 
 ```text
 hinglish-video-generator/
@@ -106,6 +148,7 @@ hinglish-video-generator/
 │   │   ├── schemas/
 │   │   ├── services/
 │   │   └── main.py
+│   │
 │   ├── tests/
 │   ├── pytest.ini
 │   └── requirements.txt
@@ -116,28 +159,36 @@ hinglish-video-generator/
 │   ├── package.json
 │   └── vite.config.ts
 │
-├── storage/
 ├── docs/
+│   └── screenshots/
+│
+├── storage/
+│
+├── tests/
+├── .gitignore
 └── README.md
 ```
 
-## Getting Started
+---
+
+## ⚙️ Getting Started
 
 ### Prerequisites
 
 - Python 3.13+
 - Node.js and npm
 - Git
-- Ollama (required for the planned local LLM integration)
+- Ollama (for upcoming local AI integration)
 
 ### 1. Clone the repository
 
 ```bash
 git clone https://github.com/thenandiniar/hinglish-explainer-video-generator.git
+
 cd hinglish-explainer-video-generator
 ```
 
-### 2. Set up the backend
+### 2. Backend Setup
 
 ```powershell
 cd backend
@@ -155,15 +206,15 @@ Start the backend:
 uvicorn app.main:app --reload
 ```
 
-Backend URL:
+Backend:
 
 http://127.0.0.1:8000
 
-Interactive API documentation:
+Interactive API Documentation:
 
 http://127.0.0.1:8000/docs
 
-### 3. Set up the frontend
+### 3. Frontend Setup
 
 Open another terminal:
 
@@ -175,17 +226,19 @@ npm install
 npm run dev
 ```
 
-Frontend URL:
+Frontend:
 
 http://localhost:5173
 
-## API Endpoints
+---
+
+## 🔌 API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
 | GET | `/` | Backend welcome message |
 | GET | `/health` | Health check |
-| POST | `/api/scripts/generate` | Generate a structured video script |
+| POST | `/api/scripts/generate` | Generate a structured script |
 
 ### Example Request
 
@@ -196,7 +249,18 @@ http://localhost:5173
 }
 ```
 
-## Running Tests
+### Example Capabilities
+
+The script API currently returns structured scene data containing:
+
+- Scene ID
+- Narration
+- Visual prompt
+- Caption
+
+---
+
+## 🧪 Running Tests
 
 From the backend directory:
 
@@ -204,21 +268,62 @@ From the backend directory:
 python -m pytest -v
 ```
 
-## Project Vision
+---
 
-The long-term vision is to build a local-first AI-powered educational video production platform that makes high-quality explainer video creation accessible, efficient, and affordable.
+## 🗺️ Development Roadmap
 
-The system is being designed around modular components so that script generation, voice synthesis, visual processing, subtitles, and video rendering can evolve independently.
+- [x] Project setup
+- [x] React frontend
+- [x] FastAPI backend
+- [x] Script generation API
+- [x] Frontend-backend integration
+- [x] Initial GitHub setup
+- [ ] Ollama local LLM integration
+- [ ] Natural Hinglish script generation
+- [ ] Text-to-speech integration
+- [ ] Visual generation and selection
+- [ ] Subtitle generation and synchronization
+- [ ] Automated video rendering
+- [ ] Complete end-to-end video generation
+- [ ] Project export and history
 
-## Development Status
+---
 
-This project is actively under development.
+## 🎯 Project Vision
 
-The frontend and backend foundations are implemented. Local AI integration and the automated video production pipeline are being developed incrementally.
+Build a complete AI-powered video production studio that makes educational content creation faster, simpler, and more accessible.
 
-## Author
+The focus is on:
 
-**Nandini A R**
+- 🇮🇳 Making technical education accessible through Hinglish.
+- 🤖 Automating repetitive video production workflows.
+- 💻 Using local AI models wherever practical.
+- 💰 Reducing dependence on expensive paid APIs.
+- 🎬 Enabling creators to produce educational videos efficiently.
 
-- GitHub: [@thenandiniar](https://github.com/thenandiniar)
-- LinkedIn: [thenandiniar](https://linkedin.com/in/thenandiniar)
+---
+
+## 👩‍💻 Author
+
+<div align="center">
+
+### Nandini A R
+
+**Tech Enthusiast | AI/ML Developer | Content Creator**
+
+<a href="https://github.com/thenandiniar">GitHub</a> •
+<a href="https://linkedin.com/in/thenandiniar">LinkedIn</a> •
+<a href="https://www.youtube.com/@thenandiniar">YouTube</a> •
+<a href="https://www.instagram.com/thenandiniar">Instagram</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Built with curiosity, code, and AI.
+
+*This project is actively under development.*
+
+</div>
